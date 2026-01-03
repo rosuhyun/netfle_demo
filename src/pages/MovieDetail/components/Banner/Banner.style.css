@@ -1,0 +1,51 @@
+/* 모달 전체 크기 제어 */
+.video-modal {
+  max-width: 900px;   /* 여기 숫자로 “딱 맞는 느낌” 조절 */
+  width: 90vw;        /* 화면 기준 반응형 */
+}
+
+/* 모달 배경 */
+.video-modal-content {
+  background-color: #000;
+  border: none;
+}
+
+/* 16:9 영상 래퍼 */
+.video-wrapper {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%; /* 16:9 */
+  background: black;
+}
+
+/* 유튜브 iframe */
+.youtube-iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* ✅ 모바일: 풀스크린에서 보기 좋게 */
+@media (max-width: 576px) {
+  .video-modal {
+    max-width: none;
+    width: 100vw;
+    margin: 0;
+  }
+
+  .video-modal-content {
+    border-radius: 0;
+    height: 100vh;
+  }
+
+  /* 모바일 풀스크린에서는 상단/하단 여백 없이 중앙에 16:9 배치 */
+  .video-wrapper {
+    width: 100vw;
+    /* 100vw * 9/16 = 56.25vw */
+    padding-top: 56.25vw;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+}

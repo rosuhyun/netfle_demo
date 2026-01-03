@@ -1,0 +1,16 @@
+.detail-box{
+    min-height: auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    /* border: 1px solid white; */
+}
+
+
+
+.detail-image {
+   width:400px;
+    height:500px;
+    background-size: cover;
+    
+}

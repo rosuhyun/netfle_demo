@@ -1,0 +1,24 @@
+/* .carousel-container{
+    overflow:hidden;
+    height:440px;
+
+} */
+.carousel-container {
+    height: 500px;
+    overflow-x: hidden;
+    overflow-y: visible;
+}
+.react-multi-carousel-list {
+    align-items: center;
+    display: flex;
+    overflow: hidden;
+    position: relative;
+}
+
+@media (max-width:480px) {
+    .carousel-container{
+        height:330px;
+        display:flex;
+        justify-content: space-between;
+    }
+}
