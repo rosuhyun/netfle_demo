@@ -36,8 +36,8 @@ const AppLayout = () => {
             style={{ maxHeight: '100px' }}
             navbarScroll
           >
-            <Nav.Link href="/" className="text-white">Home</Nav.Link>
-            <Nav.Link href="/movies" className="text-white">Movies</Nav.Link>
+            <Nav.Link onClick={()=>navigate("/")} className="text-white">Home</Nav.Link>
+            <Nav.Link onClick={()=>navigate("/movies")} className="text-white">Movies</Nav.Link>
            
           
           </Nav>
